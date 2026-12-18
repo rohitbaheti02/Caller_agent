@@ -16,4 +16,4 @@ with open("numbers.csv", newline="", encoding="utf-8") as f:
             status_callback_event=["completed", "no-answer", "busy", "failed"],
         )
         print(f"Calling {row['name']} ({row['phone']}) -> {call.sid}")
-        time.sleep(30)  # one call at a time for the demo
+        time.sleep(30)  # one call at a time 
